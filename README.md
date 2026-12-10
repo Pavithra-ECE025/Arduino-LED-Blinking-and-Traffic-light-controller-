@@ -33,9 +33,10 @@ Working Principle
 4. The Arduino sends a LOW signal to turn the LED OFF.
 5. The 220 Ω resistor limits the current through the LED.
 6. The process repeats continuously, making the LED blink.
-7. 
+
 Project Demonstration
-![My Arduino LED Blinking Project](./led blinking.jpeg)
+
+![My Arduino LED Blinking Project](led blinking.jpeg)
 
 Arduino Code
 
