@@ -36,7 +36,7 @@ Working Principle
 7. 
 Project Demonstration
 
-led blinking.jpeg
+[led blinking.jpeg]
 
 Arduino Code
 
