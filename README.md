@@ -35,8 +35,7 @@ Working Principle
 6. The process repeats continuously, making the LED blink.
 7. 
 Project Demonstration
-
-[led blinking.jpeg]
+![My Arduino LED Blinking Project](./led blinking.jpeg)
 
 Arduino Code
 
