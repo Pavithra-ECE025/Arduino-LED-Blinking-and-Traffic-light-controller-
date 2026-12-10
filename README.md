@@ -36,7 +36,7 @@ Working Principle
 7. 
 Project Demonstration
 
-![My Arduino LED Blinking Project](arduino-led-blinking.jpeg)
+![My Arduino LED Blinking Project](led-blinking.jpeg)
 
 Arduino Code
 
