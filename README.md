@@ -1,4 +1,4 @@
-# Arduino-LED-Blinking-Project
+# LED-Blinking-Project
 My first Arduino UNO LED blinking project — blinking an LED using Arduino IDE
 
 Project Overview
